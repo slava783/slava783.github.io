@@ -1,0 +1,65 @@
+header {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  justify-content: space-between;
+}
+header a {
+  margin-right: 25px;
+  font-weight: 500;
+  font-size: 24px;
+  color: black;
+  text-decoration: none;
+}
+.logo {
+  font-family: "Ledger";
+  font-size: 48px;
+}
+body {
+  font-family: "Inter Tight", sans-serif;
+  margin: 0%;
+}
+#info {
+  margin: 5% 50% 5%;
+  display: flex;
+  text-align: center;
+}
+.images {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.images img {
+  width: 500px;
+  height: 360px;
+  object-fit: cover;
+}
+.button {
+  display: inline-block;
+  color: white;
+  background-color: greenyellow;
+  text-decoration: none;
+  padding: 12px 32px;
+  border-radius: 6px;
+}
+html {
+  scroll-behavior: smooth;
+}
+.intro {
+  width: 250px;
+  height: 250px;
+  background-image: url("круг.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px 25px;
+  box-sizing: border-box;
+  flex-direction: column;
+}
